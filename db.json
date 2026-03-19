@@ -1,0 +1,19 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Alice"
+        },
+        {
+            "id": 2,
+            "name": "Bob"
+        }
+    ],
+    "posts": [
+        {
+            "id": 1,
+            "title": "Hello World",
+            "author": "Alice"
+        }
+    ]
+}
